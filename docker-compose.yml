@@ -1,0 +1,52 @@
+version: "3.9"
+
+services:
+  # ── Data preparation (run once, then the API service takes over) ──────────
+  prepare-data:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    command: python scripts/01_prepare_data.py
+    profiles:
+      - setup      # Only runs with: docker-compose --profile setup up prepare-data
+
+  cluster:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    command: python scripts/02_run_clustering.py
+    profiles:
+      - setup
+    depends_on:
+      - prepare-data
+
+  # ── API service ───────────────────────────────────────────────────────────
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount pre-built data and models from host → container
+      - ./data:/app/data
+      - ./models:/app/models
+    environment:
+      - SIMILARITY_THRESHOLD=0.85
+      - N_CLUSTERS=15
+      - CHROMA_PERSIST_DIR=/app/data/chroma_db
+      - CLUSTER_MODEL_PATH=/app/models/fuzzy_clusters.npz
+      - PCA_MODEL_PATH=/app/models/pca.pkl
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+# Usage:
+# 1. Build and run data prep (first time only):
+#    docker-compose --profile setup up prepare-data cluster
+# 2. Start the API:
+#    docker-compose up api

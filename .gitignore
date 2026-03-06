@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+
+# Generated data (large files; add them back to git if you want to share)
+data/chroma_db/
+models/embeddings.npy
+models/doc_ids.npy
+models/original_indices.npy
+
+# Keep generated analysis + model files
+!models/pca.pkl
+!models/fuzzy_clusters.npz
+!models/cluster_analysis.json
+!models/*.png
+!models/threshold_analysis.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Torch cache
+*.bin
+*.safetensors
+sentence_transformers/

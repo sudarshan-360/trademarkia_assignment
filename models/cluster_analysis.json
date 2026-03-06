@@ -1,0 +1,1001 @@
+{
+  "n_clusters": 15,
+  "fpc": 1.1708055224728714e-08,
+  "silhouette_scores": {
+    "10": -0.018064232543110847,
+    "12": -0.03210391849279404,
+    "15": -0.0485709011554718,
+    "18": -0.06799628585577011,
+    "20": -0.051070328801870346
+  },
+  "best_k_by_silhouette": 10,
+  "n_boundary_docs": 17859,
+  "boundary_fraction": 1.0,
+  "cluster_reports": [
+    {
+      "cluster_id": 0,
+      "size": 6,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "pts",
+        "la",
+        "pt",
+        "vs",
+        "16",
+        "10",
+        "15",
+        "20",
+        "calgary",
+        "19"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0667,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0667,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0667,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0667,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0667,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_013712",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "9": 0.067
+          },
+          "text_snippet": "You can learn how to build a deyhdrator very easily from the book, \"The\nHungry Hiker's Guide to Good Food,\" by Gretchen McHugh. The heat source\nis a 100 watt light bulb. Basically, it's a vertical woo"
+        },
+        {
+          "doc_id": "doc_009073",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "1": 0.067,
+            "0": 0.067
+          },
+          "text_snippet": "re: extended Ka bands.\n\nI recently bought a 2 band detector. You guys must all think I'm\nnuts, right? Well, I did a little research into Ka usage in this\narea and found out that Ka is not currently be"
+        },
+        {
+          "doc_id": "doc_006620",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "9": 0.067,
+            "0": 0.067
+          },
+          "text_snippet": "They do. According the the Los Angeles Police Department, illegal\nmanufacture is one the three primary sources of machine guns and\nsubmachine guns used in crimes (sumggling and theft from the\npolice a"
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "size": 4,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "message",
+        "user",
+        "like",
+        "doctors",
+        "bike",
+        "having",
+        "wrong",
+        "output",
+        "compressed",
+        "lock"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0667,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0667,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0667,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0667,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0667,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_000956",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "7": 0.067,
+            "4": 0.067
+          },
+          "text_snippet": "Hi.\n\nI'm not sure what the other guy (can't track down his post for his name)\nwas talking about when he made the claim that cobralinks are not adjustable.\nThey are. There's a space between each link w"
+        },
+        {
+          "doc_id": "doc_018513",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "Okay, this is a long shot.\n\nMy friend Robin has recurring bouts of mononucleosis-type symptoms, very \nregularly. This has been going on for a number of years. She's seen a \nnumber of doctors; six was "
+        },
+        {
+          "doc_id": "doc_008589",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "May I suggest that any any proposed cipher system\nhaving less entropy than the user's key and message can have\nan embedded subliminal channel as big as the\ndifference in entropies between the entropy "
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "size": 2,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "hard",
+        "numbers",
+        "better",
+        "planned",
+        "boost",
+        "bus",
+        "cause",
+        "exact",
+        "mission",
+        "small"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0667,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0667,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0667,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0667,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0667,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_012474",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^\n\nI am sure your numbers are far better then mine. As i said above,\ni don't have exact numbers.\n\nHow different would the contamination threat of a small manuevering tug\nbe from t"
+        },
+        {
+          "doc_id": "doc_003327",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "The screws are Torx screws and the tool isn't to hard to find. It's a\nmatter of finding one with a long enough shaft to do the trick. \n \nNo it is not a good idea to take that fan out. Why because it w"
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "size": 11,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "called",
+        "makes",
+        "using",
+        "nose",
+        "satellite",
+        "scale",
+        "windows",
+        "large",
+        "making",
+        "near"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0668,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0668,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0668,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0668,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0668,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_017395",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "3": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "If the new Kuiper belt object *is* called 'Karla', the next\none should be called 'Smiley'."
+        },
+        {
+          "doc_id": "doc_016258",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "11": 0.067
+          },
+          "text_snippet": "From: \n\nIf this facility is in Kaliningrad, this is not near Moscow,\nit is in fact the ex-East Prussian Konigsberg, now a Russian\nenclave on the Baltic coast. It is served by ships and rail, \nand the "
+        },
+        {
+          "doc_id": "doc_014502",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "3": 0.067,
+            "12": 0.067
+          },
+          "text_snippet": "Great! I'll visit the National Air and Space Museum at the end of the\nmonth with my wife, who was also working at General Atomic at the time.\nOnce again netnews has enriched my life."
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "size": 1,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "true",
+        "drag",
+        "bikes",
+        "drive",
+        "zone",
+        "equally",
+        "entries",
+        "entry",
+        "environment",
+        "environmental"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0667,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0667,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0667,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0667,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0667,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_016598",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "This is true as evinced by the popularity of shaft-drive drag bikes."
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "size": 2,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "good",
+        "test",
+        "haven seen",
+        "rom",
+        "reason",
+        "cage",
+        "conductor",
+        "fields",
+        "section",
+        "plane"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_013122",
+          "membership": 0.0667,
+          "text_snippet": "(Deletion)\n \nYou have demanded harsh punishments of several crimes. Repeating\noffenders have slipped in only as justification of harsh punishment at\nall. Typically religious doublespeak. Whenever you "
+        },
+        {
+          "doc_id": "doc_001401",
+          "membership": 0.0667,
+          "text_snippet": "Personal attacks? \n\nDeliberate misinterpretation of a persons statement? (By cutting out\nthe part of the statement, he tries to blunt the thrust of the sentence.\nHe never addresses the issue of extree"
+        },
+        {
+          "doc_id": "doc_006636",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n[underlining mine/Quean Lutibelle]\n\nYes, those who apply it hate"
+        },
+        {
+          "doc_id": "doc_018137",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nWhen are we going to hear a Christian answer to this question? \n\nIn para"
+        },
+        {
+          "doc_id": "doc_011024",
+          "membership": 0.0667,
+          "text_snippet": "Good point. If you haven't read \"The True Believer\" by Eric Hoffer, do\nso at your first opportunity. I don't know why Hoffer is out of style\nnow, but \"The True Believer\" is still the best explanation "
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_001149",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "6": 0.067,
+            "5": 0.067
+          },
+          "text_snippet": "Nope, I haven't seen the film, but Taylor's biography (\"The Curve of \nBinding Energy\") contains a short section on Orion and this test flight.\nApparently it was quite impressi, and got von Braun very "
+        },
+        {
+          "doc_id": "doc_003321",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "Well, one reason for getting conflicting answers is that it depends on\nwhat you want the ground plane to do. A continuous conductor is a good \nelectrostatic shield. Do you have signals on your board t"
+        }
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "size": 2,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "copyright",
+        "patent",
+        "circuit",
+        "man",
+        "design",
+        "cover",
+        "ideas",
+        "does",
+        "unlikely",
+        "issue"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_013122",
+          "membership": 0.0667,
+          "text_snippet": "(Deletion)\n \nYou have demanded harsh punishments of several crimes. Repeating\noffenders have slipped in only as justification of harsh punishment at\nall. Typically religious doublespeak. Whenever you "
+        },
+        {
+          "doc_id": "doc_006636",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n[underlining mine/Quean Lutibelle]\n\nYes, those who apply it hate"
+        },
+        {
+          "doc_id": "doc_001401",
+          "membership": 0.0667,
+          "text_snippet": "Personal attacks? \n\nDeliberate misinterpretation of a persons statement? (By cutting out\nthe part of the statement, he tries to blunt the thrust of the sentence.\nHe never addresses the issue of extree"
+        },
+        {
+          "doc_id": "doc_018137",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nWhen are we going to hear a Christian answer to this question? \n\nIn para"
+        },
+        {
+          "doc_id": "doc_011024",
+          "membership": 0.0667,
+          "text_snippet": "Good point. If you haven't read \"The True Believer\" by Eric Hoffer, do\nso at your first opportunity. I don't know why Hoffer is out of style\nnow, but \"The True Believer\" is still the best explanation "
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_016892",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "6": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "There are two issues here: copyright and patent.\n\nThe magazine article's contents are copyrighted, and may not be reproduced,\ntranslated, etc., without the copyright holder's permission. However, this"
+        },
+        {
+          "doc_id": "doc_008071",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "13": 0.067,
+            "10": 0.067
+          },
+          "text_snippet": "Actually, there can be any number of players on a side. You can\nhave a 25-man roster, a 40-man roster, etc....\n\nRyan Robbins\nPenobscot Hall\nUniversity of Maine"
+        }
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "size": 2,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "paper",
+        "able",
+        "surface",
+        "looked",
+        "does anybody",
+        "don know",
+        "cut",
+        "anybody",
+        "welcome",
+        "solve"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0667,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0667,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0667,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0667,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0667,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_005505",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "Does anybody have an algorithm for \"flattening\" out a globe, or any other\nparametric surface, that is definied parametrically. \nThat is, I would like to take a sheet of paper and a knife and to be\nabl"
+        },
+        {
+          "doc_id": "doc_006602",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "12": 0.067,
+            "7": 0.067
+          },
+          "text_snippet": "I'm most of the way through adding a grammar for parsing the #if expressions.\nI don't know when I'll be able to get back to it; you're welcome to what I \nhave so far. I haven't looked at other version"
+        }
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "size": 5,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "stones",
+        "kidney",
+        "doctor",
+        "pain",
+        "direction",
+        "thing",
+        "time",
+        "record",
+        "best",
+        "just"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_013122",
+          "membership": 0.0667,
+          "text_snippet": "(Deletion)\n \nYou have demanded harsh punishments of several crimes. Repeating\noffenders have slipped in only as justification of harsh punishment at\nall. Typically religious doublespeak. Whenever you "
+        },
+        {
+          "doc_id": "doc_006636",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n[underlining mine/Quean Lutibelle]\n\nYes, those who apply it hate"
+        },
+        {
+          "doc_id": "doc_001401",
+          "membership": 0.0667,
+          "text_snippet": "Personal attacks? \n\nDeliberate misinterpretation of a persons statement? (By cutting out\nthe part of the statement, he tries to blunt the thrust of the sentence.\nHe never addresses the issue of extree"
+        },
+        {
+          "doc_id": "doc_018137",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nWhen are we going to hear a Christian answer to this question? \n\nIn para"
+        },
+        {
+          "doc_id": "doc_011024",
+          "membership": 0.0667,
+          "text_snippet": "Good point. If you haven't read \"The True Believer\" by Eric Hoffer, do\nso at your first opportunity. I don't know why Hoffer is out of style\nnow, but \"The True Believer\" is still the best explanation "
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_010709",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "8": 0.067,
+            "14": 0.067
+          },
+          "text_snippet": "I was just wondering if exercises specific to particular regions of the\nbody (such as thighs) will basically only tone the thighs, or if fat\nfrom other parts of the body (such as breasts) would be aff"
+        },
+        {
+          "doc_id": "doc_013142",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "8": 0.067
+          },
+          "text_snippet": "Actually, both numbers are correct. The difference is in the direction\nof the acceleration. For pilots, accelerations tend to be transverse to\nthe direction you're facing (pulling out from a steep div"
+        },
+        {
+          "doc_id": "doc_003397",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "8": 0.067
+          },
+          "text_snippet": "has no\nmitigate\nliterature,\n\nFirst, let me offer you my condolences. I've had kidney stones 4 times \nand I know the pain she is going through. First, it is best that she see \na doctor. However, every "
+        }
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "size": 3,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "gm",
+        "moncton",
+        "st",
+        "st john",
+        "baltimore",
+        "cape",
+        "rochester",
+        "springfield",
+        "providence",
+        "vs"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_013122",
+          "membership": 0.0667,
+          "text_snippet": "(Deletion)\n \nYou have demanded harsh punishments of several crimes. Repeating\noffenders have slipped in only as justification of harsh punishment at\nall. Typically religious doublespeak. Whenever you "
+        },
+        {
+          "doc_id": "doc_006636",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n[underlining mine/Quean Lutibelle]\n\nYes, those who apply it hate"
+        },
+        {
+          "doc_id": "doc_001401",
+          "membership": 0.0667,
+          "text_snippet": "Personal attacks? \n\nDeliberate misinterpretation of a persons statement? (By cutting out\nthe part of the statement, he tries to blunt the thrust of the sentence.\nHe never addresses the issue of extree"
+        },
+        {
+          "doc_id": "doc_018137",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nWhen are we going to hear a Christian answer to this question? \n\nIn para"
+        },
+        {
+          "doc_id": "doc_011024",
+          "membership": 0.0667,
+          "text_snippet": "Good point. If you haven't read \"The True Believer\" by Eric Hoffer, do\nso at your first opportunity. I don't know why Hoffer is out of style\nnow, but \"The True Believer\" is still the best explanation "
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_008336",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "9": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "GAME(S) OF 4/15\n\nADIRONDACK 6 CDI 2 (Adirondack leads series, 1-0)\n\nFIRST ROUND \nSpringfield Indians vs Providence Bruins\nGm 1: Springfield 3 PROVIDENCE 2 \nGm 2: Springfield 5 PROVIDENCE 4\nGm 3: 4/16 "
+        },
+        {
+          "doc_id": "doc_005873",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "9": 0.067,
+            "6": 0.067
+          },
+          "text_snippet": "I believe we are down to two: the 15-day and the 60-day. (I don't remember \na 30-day, but rather a 21-day. Anyways, it's gone now.) The period length \nis a minimum, not a maximum. You can keep a guy o"
+        },
+        {
+          "doc_id": "doc_006779",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "9": 0.067,
+            "14": 0.067
+          },
+          "text_snippet": "DEG has many german-born forwards in the team. In fact the majority of players\nare german-born. 1992-93 DEG had 11150 average in 11800 spectator arena.\n\nMy Possible-NHL(European league)-site list:\nSwi"
+        }
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "size": 0,
+      "mean_membership": 0,
+      "top_terms": [
+        "zone",
+        "equipped",
+        "entries",
+        "entry",
+        "environment",
+        "environmental",
+        "equal",
+        "equally",
+        "equipment",
+        "equivalent"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_013122",
+          "membership": 0.0667,
+          "text_snippet": "(Deletion)\n \nYou have demanded harsh punishments of several crimes. Repeating\noffenders have slipped in only as justification of harsh punishment at\nall. Typically religious doublespeak. Whenever you "
+        },
+        {
+          "doc_id": "doc_006636",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n[underlining mine/Quean Lutibelle]\n\nYes, those who apply it hate"
+        },
+        {
+          "doc_id": "doc_001401",
+          "membership": 0.0667,
+          "text_snippet": "Personal attacks? \n\nDeliberate misinterpretation of a persons statement? (By cutting out\nthe part of the statement, he tries to blunt the thrust of the sentence.\nHe never addresses the issue of extree"
+        },
+        {
+          "doc_id": "doc_018137",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nWhen are we going to hear a Christian answer to this question? \n\nIn para"
+        },
+        {
+          "doc_id": "doc_011024",
+          "membership": 0.0667,
+          "text_snippet": "Good point. If you haven't read \"The True Believer\" by Eric Hoffer, do\nso at your first opportunity. I don't know why Hoffer is out of style\nnow, but \"The True Believer\" is still the best explanation "
+        }
+      ],
+      "boundary_docs": []
+    },
+    {
+      "cluster_id": 11,
+      "size": 8574,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "ax",
+        "ax ax",
+        "max",
+        "use",
+        "windows",
+        "file",
+        "like",
+        "dos",
+        "program",
+        "used"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0668,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0668,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0668,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0668,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0668,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_009204",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "11": 0.067,
+            "3": 0.067
+          },
+          "text_snippet": "While I have respect for John's ability and integrity, I really regret his\nleaving just after a major release (or, more accurately, making the release\njust before leaving). Several of us are having pr"
+        },
+        {
+          "doc_id": "doc_004440",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "11": 0.067,
+            "3": 0.067
+          },
+          "text_snippet": "Just a quick, simple question really...\n\n How many wheels are affected by the emergency brake on an '86 Nissan\nMaxima. I've heard that all four are affected, but this would seem unusual\nto me. I thoug"
+        },
+        {
+          "doc_id": "doc_009826",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "11": 0.067,
+            "3": 0.067
+          },
+          "text_snippet": "Tektronix 453 scope for sale:\n\n - 50MHz bandwidth\n - portable (NOT one of the 5xx series boatanchors! :^)\n - delayed sweep\n - works fine\n - I don't have the manual (they are available from various pla"
+        }
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "size": 0,
+      "mean_membership": 0,
+      "top_terms": [
+        "zone",
+        "equipped",
+        "entries",
+        "entry",
+        "environment",
+        "environmental",
+        "equal",
+        "equally",
+        "equipment",
+        "equivalent"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_006966",
+          "membership": 0.0667,
+          "text_snippet": "FOR SALE !!!\n\n DECpc 325sxLP\n\n It's in very good condition, used for one year. It has\n\n - 25 Mhz Intel 386\n - 52 MB Hard Disk\n - Super Color VGA Monitor\n - 2-button mouse\n - 1.44 MG floppy disk drive\n"
+        },
+        {
+          "doc_id": "doc_011026",
+          "membership": 0.0667,
+          "text_snippet": "For Sale: 386SX-16Mz, 8 meg RAM!, 120 meg Maxtor IDE hard disk, AMI BIOS\n STB PowerGraph SVGA, 1MB (up to 1024x768x256)\n LOOP 14\" color SVGA monitor (.28 dot pitch)\n 1.2 & 1.44 diskette drives\n Deskto"
+        },
+        {
+          "doc_id": "doc_004041",
+          "membership": 0.0667,
+          "text_snippet": "Can someone recommend an inexpensive 19\" monochrome X station, that\nis not PC software emulation based? Please tell me manufacturer,\nmodel, price and any other significant specs. Thanks."
+        },
+        {
+          "doc_id": "doc_002015",
+          "membership": 0.0667,
+          "text_snippet": "For sale in the Baltimore - DC Area\n\nOne Mac 2X 8/80 with Radius 24 Bit Color Dual Page display and adapter\nMicrotek 300Z color scanner\nQMS ColorScript 10 Color Postscript Printer\n2400 Baud Modem\nDyan"
+        },
+        {
+          "doc_id": "doc_008028",
+          "membership": 0.0667,
+          "text_snippet": "Hi folks,\n\nAt the end of the summer I'm planning on getting a new computer (486DX50 or\n486DX2/66) and have been poking around in Computer Shopper. Anyway I saw\nthe ads for the Diamond Viper (Local Bus"
+        }
+      ],
+      "boundary_docs": []
+    },
+    {
+      "cluster_id": 13,
+      "size": 3,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "games",
+        "bugs",
+        "warning",
+        "hours",
+        "wings",
+        "known",
+        "difference",
+        "make",
+        "know",
+        "launch"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_013122",
+          "membership": 0.0667,
+          "text_snippet": "(Deletion)\n \nYou have demanded harsh punishments of several crimes. Repeating\noffenders have slipped in only as justification of harsh punishment at\nall. Typically religious doublespeak. Whenever you "
+        },
+        {
+          "doc_id": "doc_001401",
+          "membership": 0.0667,
+          "text_snippet": "Personal attacks? \n\nDeliberate misinterpretation of a persons statement? (By cutting out\nthe part of the statement, he tries to blunt the thrust of the sentence.\nHe never addresses the issue of extree"
+        },
+        {
+          "doc_id": "doc_006636",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n[underlining mine/Quean Lutibelle]\n\nYes, those who apply it hate"
+        },
+        {
+          "doc_id": "doc_018137",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nWhen are we going to hear a Christian answer to this question? \n\nIn para"
+        },
+        {
+          "doc_id": "doc_011024",
+          "membership": 0.0667,
+          "text_snippet": "Good point. If you haven't read \"The True Believer\" by Eric Hoffer, do\nso at your first opportunity. I don't know why Hoffer is out of style\nnow, but \"The True Believer\" is still the best explanation "
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_007817",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "13": 0.067,
+            "14": 0.067
+          },
+          "text_snippet": "A related question (which I haven't given that much serious thought \nto): at what lattitude is the average length of the day (averaged \nover the whole year) maximized? Is this function a constant=\n12 "
+        },
+        {
+          "doc_id": "doc_010390",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "John Girash writes...\n\nYou can get WJR a LONG way away. The problem is that, because of those\nwell known and beloved \"contractual obligations\", WJR will be doing\nTiger baseball instead of the Wings pl"
+        },
+        {
+          "doc_id": "doc_004375",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "From article by (Tom A Baker):\n\nMy understanding is that the 'expected errors' are basically\nknown bugs in the warning system software - things are checked\nthat don't have the right values in yet beca"
+        }
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "size": 9244,
+      "mean_membership": 0.0667,
+      "top_terms": [
+        "people",
+        "god",
+        "don",
+        "think",
+        "like",
+        "just",
+        "say",
+        "time",
+        "know",
+        "said"
+      ],
+      "representative_docs": [
+        {
+          "doc_id": "doc_013122",
+          "membership": 0.0667,
+          "text_snippet": "(Deletion)\n \nYou have demanded harsh punishments of several crimes. Repeating\noffenders have slipped in only as justification of harsh punishment at\nall. Typically religious doublespeak. Whenever you "
+        },
+        {
+          "doc_id": "doc_001401",
+          "membership": 0.0667,
+          "text_snippet": "Personal attacks? \n\nDeliberate misinterpretation of a persons statement? (By cutting out\nthe part of the statement, he tries to blunt the thrust of the sentence.\nHe never addresses the issue of extree"
+        },
+        {
+          "doc_id": "doc_006636",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n[underlining mine/Quean Lutibelle]\n\nYes, those who apply it hate"
+        },
+        {
+          "doc_id": "doc_018137",
+          "membership": 0.0667,
+          "text_snippet": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nWhen are we going to hear a Christian answer to this question? \n\nIn para"
+        },
+        {
+          "doc_id": "doc_011024",
+          "membership": 0.0667,
+          "text_snippet": "Good point. If you haven't read \"The True Believer\" by Eric Hoffer, do\nso at your first opportunity. I don't know why Hoffer is out of style\nnow, but \"The True Believer\" is still the best explanation "
+        }
+      ],
+      "boundary_docs": [
+        {
+          "doc_id": "doc_011285",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "I'd have to say the most impressive HRs I've ever see came from Dave Kingman\nand his infamous moon-raker drives..."
+        },
+        {
+          "doc_id": "doc_009440",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "Well, let me see if I can explain it. It's similar to collecting coins,\nor stamps, or campaign buttons, or coke bottles, or juke boxes, or model\ntrains, or just about anything else that is collected ("
+        },
+        {
+          "doc_id": "doc_015592",
+          "entropy": 1.0,
+          "top_2_memberships": {
+            "14": 0.067,
+            "13": 0.067
+          },
+          "text_snippet": "=>Yup. The demonstration to which you refer consists of placing a leaf between\n=>the plates, and taking a Kirlian photograph of it. You then cut off part of\n=>the leaf, put the top plate back on, and "
+        }
+      ]
+    }
+  ]
+}
